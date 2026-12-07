@@ -1,11 +1,19 @@
-> **CultureReset fork of the upstream project shown under "forked from" at the top of this page.** An editor plugin specification and its official plugins.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use the upstream project.
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[cursor/plugins](https://github.com/cursor/plugins)** (default branch `main`). Upstream describes itself as: An editor plugin specification and its official plugins.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `c1c0a32` (2026-09-15). Upstream `main` now has 585 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/cursor/plugins).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `2420fd2` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
